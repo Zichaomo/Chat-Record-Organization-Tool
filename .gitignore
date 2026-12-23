@@ -1,0 +1,37 @@
+# 本机测试截图、人工标注和真实聊天导出
+/.local/
+__pycache__/
+
+# 私人聊天记录、归档数据和运行结果
+/微信聊天记录/
+/企微聊天记录/
+**/serverData/
+**/.weflow-cli/
+**/dot-connection-result.json
+*.bak
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# 凭据和机器本地配置
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.dpapi
+
+# 本机依赖和构建目录
+node_modules/
+.venv/
+.venv-*/
+.pip-cache/
+.pip-temp/
+.npm-cache/
+*.pyc
+*.exe
+*.whl
+/微信工具/weflow-cli/builds/deferred-output/
